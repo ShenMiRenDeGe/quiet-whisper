@@ -1,0 +1,25 @@
+# Python 虚拟环境（几百 MB，绝不能上传）
+venv/
+.venv/
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# 模型与音频输出（flac/wav/srt/txt 等大文件）
+output/
+*.flac
+*.wav
+*.mp3
+*.m4a
+*.srt
+*.vtt
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# 注意：README.md、requirements.txt、*.bat、*.py 均会被正常上传
