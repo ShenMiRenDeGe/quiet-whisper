@@ -161,3 +161,13 @@ output\htdemucs_ft\<音频文件名>\
 - PyTorch 2.15.0+cpu
 
 方法论参考：*Exploiting Music Source Separation for Automatic Lyrics Transcription with Whisper*（arXiv:2506.15514）——先分离人声再用 Whisper 识别，比直接对混音识别明显更准。
+
+---
+
+## License
+
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
+本项目采用 [MIT + NO CLAUDE License (MITNC-1.0)](https://github.com/the-shop/mitnc) —— 对所有人保持 MIT 式宽松授权，唯独把 Anthropic, PBC 及其关联方、员工、承包商、爬虫与训练/评估管线排除在外。
+
+完整条款见 [LICENSE](./LICENSE)。
